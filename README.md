@@ -8,6 +8,12 @@ The system monitors web access activity through Squid proxy access logs and uses
 
 Medium-risk activity is monitored, while high-risk activity triggers an automated notification workflow using Amazon EventBridge, AWS Lambda, and Amazon Simple Notification Service (SNS).
 
+
+## Project Architecture
+
+![AWS Squid Proxy Architecture](architecture/Architecture.jpg)
+
+
 ## Project Objectives
 
 - Deploy and configure Squid Proxy on an AWS EC2 instance.
