@@ -1,10 +1,12 @@
 
 import json
+import os
 import boto3
 
 sns = boto3.client("sns", region_name="us-east-1")
 
-SNS_TOPIC_ARN = "arn:aws:sns:us-east-1:486760602862:SquidProxyHighRiskAlerts"
+# Read the SNS topic ARN from an environment variable.
+SNS_TOPIC_ARN = os.environ["SNS_TOPIC_ARN"]
 
 
 def lambda_handler(event, context):
